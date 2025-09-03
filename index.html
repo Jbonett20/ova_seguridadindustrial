@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVA - ESING - SEGURIDAD INDUSTRIAL</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intro.js@7.2.0/minified/introjs.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./assets/dist/sass/animate.min.css">
+    <!-- Enlace de Font Awesome para los íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <!-- Logo como imagen -->
+        <div class="logo">
+            <img src="img/LogoHeader.png" alt="Logo" class="logo-img">
+        </div>
+        <div>
+            <p style="margin-top: 2%;">OVA: SEGURIDAD INDUSTRIAL</p>
+        </div>
+        <div>
+            <p style="margin-top: 2%;" id="NameUsr">BIENVENIDO</p>
+        </div>
+        <div class="logo_salir">
+            <!--   <img  src="assets/dist/images/usuario.png" alt="Usuario en Dimar Blackboard"> -->
+            <button class="boton" id="recursos-btn" style="min-width: 65px;" data-step="5"
+                data-intro="<p>Haz clic aquí para explorar más contenido útil.</p>
+                        <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                Recursos
+            </button>
+            <button class="salir boton" id="SalirBtn" style="min-width: 65px;">Salir</button>
+        </div>
+
+    </header>
+
+
+    <div class="main-content">
+        <div class="modulos">
+            <div class="modulo module" id="mod1" data-step="1"
+                data-intro="En esta parte encontrará el progreso de cada uno de los modulos de acuerdo con la diapositiva en la que estes
+                <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                <div class="porcentaje-esfera" id="module_1">0%</div>
+                <p>Modulo 1</p>
+            </div>
+            <div class="modulo" id="mod2">
+                <div class="porcentaje-esfera2">0%</div>
+                <p>Modulo 2</p>
+            </div>
+            <div class="modulo" id="mod3">
+                <div class="porcentaje-esfera3">0%</div>
+                <p>Modulo 3</p>
+            </div>
+            <div class="barra-lateral" data-step="2"
+                data-intro="Por otro lado aqui podras encontrar el progreso general del curso
+                <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                <div class="progreso">
+                    <div class="barra-llena avanceTotal">0%</div>
+
+                </div>
+                <p>Progreso Total</p>
+            </div>
+        </div>
+        <input type="hidden" name="finalizado" id="finalizado" value="NO">
+        <div class="class modulo1">
+            <div class="contenido">
+
+                <div class="info" id="conten_modulo1">
+                    <!-- Módulo 1 -->
+                    <div id="module_1" class="modul">
+                        <!-- Diapositiva 1 -->
+
+                        <div class="slide animate__animated animate__backInDown" id="con_mod_1_1">
+                            <h2 class="titulo">Sistema General de Riesgos Laborales</h2>
+                            <br>
+                            <h3>Qué es?</h3>
+                            <p style="text-align: justify; font-size: 18px; padding: 2%;">
+                                <strong>El Sistema General de Riesgos Laborales</strong> es el conjunto de entidades
+                                públicas y privadas, normas y procedimientos,
+                                que actúa como un mecanismo de protección para todos los trabajadores en Colombia.
+
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <strong>Propósito:</strong> Está encaminado a, PREVENIR, PROTEGER Y ATENDER a los
+                                trabajadores de los efectos de las enfermedades y los accidentes que pueden
+                                ocurrirles
+                                con ocasión o como consecuencia del trabajo que desarrollan.
+                                En caso que se presenten, busca:
+                                Mitigar su severidad.
+                                Atender e indemnizar a los trabajadores o sus familiares en caso de accidentes de
+                                trabajo o enfermedad laboral.
+
+
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <strong>Normatividad:</strong> El SGRL establecido en el Decreto Ley 1295 de 1994 y
+                                la
+                                Ley 776 de 2002 forma parte
+                                del Sistema de Seguridad Social Integral, establecido por la Ley 100 de 1993.
+                            </p>
+                            <div style="text-align: center; padding-left: 2%;">
+                                <img style="width: 8%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/que.jpg">
+                            </div>
+                        </div>
+
+
+                        <!-- Diapositiva 2 -->
+                        <style>
+                            #m2 {
+                                display: flex !important;
+                                flex-wrap: nowrap !important;
+                                align-items: flex-start !important;
+                                justify-content: flex-start !important;
+                                margin-bottom: 50px;
+                            }
+                        </style>
+                        <div class="slide animate__animated animate__backInLeft" id="con_mod_1_2"
+                            style=" align-items: flex-start; gap: 20px; padding: 2%; display:none; ">
+                            <h2 class="titulo">Sistema General de Riesgos Laborales</h2>
+                            <br>
+                            <h3>El Sistema General de Riesgos Laborales en Colombia</h3>
+                            <p style="text-align:center; font-size: 18px; padding: 1%;">
+                                Sistema Integrado de Seguridad Social
+                                <br>
+                            </p>
+                            <div>
+                                <div style="text-align:center; margin-left: 10px;">
+                                    <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px; animation-duration: 10s;"
+                                        src="assets/dist/images/seg.png">
+                                </div>
+                                <br>
+                            </div>
+
+                        </div>
+                        <!-- diapositiva 3-->
+                        <div class="slide" id="con_mod_1_3"
+                            style=" align-items: flex-start; gap: 20px; padding: 2%; display:none; ">
+                            <h2 class="titulo animate__animated animate__backInLeft">Sistema General de Riesgos
+                                Laborales</h2>
+                            <br>
+                            <h4 class="animate__animated animate__backInLeft">El riesgo de accidente de trabajo</h4>
+                            <div style="display:flex;padding: 2%" class="animate__animated animate__backInLeft">
+
+                                <div style="padding: 2%">
+                                    <p style="text-align:center; font-size: 14px;"
+                                        class="text animate__animated animate__backInLeft">
+                                        Empleador
+                                    </p>
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px; "
+                                        src="assets/dist/images/empleador.jpg">
+                                </div>
+                                <div class="text">
+
+                                    <p style="text-align:center; font-size: 14px;">Riesgo</p>
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/riesgo.jpg">
+
+                                </div>
+                                <div>
+                                    <p style="text-align:center; font-size: 14px;padding: 2%;">Trabajadores
+                                    </p>
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/trabajadores.jpg" class="responsive-image">
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+                        <!-- diapositiva 4-->
+                        <div class="slide animate__animated animate__backInLeft" id="con_mod_1_4"
+                            style=" align-items: flex-start; gap: 20px; padding: 2%; display:none; ">
+                            <h2 class="titulo">Sistema General de Riesgos Laborales</h2>
+                            <br>
+                            <h3>Método de actuación</h3>
+                            <div style="display:flex;">
+                                <div class="text">
+                                    <p style="text-align:justify; font-size: 18px;">
+                                        Es necesario ubicar objetivos para:
+
+                                        Para un terreno ubicado en un punto X de Colombia, se requiere realizar
+                                        plantear
+                                        los pasos a seguir para explorar el suelo con el fin de establecer el método
+                                        de
+                                        exploración para hacer la investigación geotécnica de los estratos
+                                        subyacentes
+                                        del sitio del proyecto.
+
+                                    </p>
+                                    <p style="text-align:justify; font-size: 18px;">
+                                        -Fijación de las prestaciones
+                                    </p>
+                                    <p style="text-align:justify; font-size: 18px;">
+                                        -Reparación frente a la ocurrencia del siniestro.
+                                    </p>
+                                    <p style="text-align:justify; font-size: 18px;">
+                                        -Identificar las causas del riesgo
+                                    </p>
+                                    <div>
+                                        <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                            src="assets/dist/images/identificador.png" class="responsive-image">
+
+                                    </div>
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/imagen1.jpg" class="responsive-image">
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <!-- diapositiva 5-->
+                        <div class="slide" id="con_mod_1_5"
+                            style=" align-items: flex-start; gap: 20px; padding: 2%; display:none; ">
+                            <h2 class="titulo animate__animated animate__backInRight">Sistema General de Riesgos
+                                Laborales</h2>
+                            <br>
+                            <h3 class="animate__animated animate__backInRight">Planteamiento del programa de
+                                exploración
+                                del suelo</h3>
+                            <div>
+
+                                <p style="text-align:center; font-size: 18px;padding-left: 2%;"
+                                    class="animate__animated animate__backInRight">
+                                    Esquema institucional del sistema general de riesgos laborales
+                                </p>
+                            </div>
+                            <div>
+                                <img style="width: 100%; max-width: 400px; height: auto; border-radius: 5px;"
+                                    class="animate__animated animate__backInLeft" src="assets/dist/images/esquema.png">
+
+                            </div>
+
+                        </div>
+                        <!-- diapositiva 6-->
+                        <div class="slide animate__animated animate__zoomInDown" id="con_mod_1_6"
+                            style=" align-items: flex-start; gap: 20px; padding: 2%; display:none; ">
+                            <h2 class="titulo">Sistema General de Riesgos Laborales</h2>
+                            <br>
+                            <h3>La afiliación en el sistema general de riesgos laborales</h3>
+                            <div style="display:flex;">
+                                <p style="text-align:justify; font-size: 18px;padding: 1%;">
+                                    Todos los empleadores públicos y privados deben afiliarse al sistema.
+                                    Son afiliados obligatorios:
+                                    Trabajadores dependientes, vinculados mediante contrato de trabajo o como
+                                    servidores
+                                    públicos.
+                                    Contratistas vinculados a través de un contrato formal de prestación de
+                                    servicios
+                                    superior a un mes.
+                                    Pensionados que se reincorporen a la fuerza laboral.
+                                    El empleador está obligado a pagar, así como, el contratista de clase de riesgo
+                                    1, 2
+                                    y 3 (en clase de riesgo 4 y 5 paga el contratante).
+                                    El empleador que no afilie a sus trabajadores al sistema será responsable de las
+                                    prestaciones que se causen para ellos en este ramo de la seguridad social.
+
+                                </p>
+
+                            </div>
+                            <div class="responsive-image">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/afiliacion.jpg"
+                                    class="animate__animated animate__zoomInDown">
+                            </div>
+                        </div>
+
+
+
+                        <!-- diapositiva 7-->
+                        <div class="slide animate__animated animate__backInLeft" id="con_mod_1_7"
+                            style=" align-items: flex-start; gap: 20px; padding: 2%; display:none; ">
+                            <h2 class="titulo">Sistema General de Riesgos Laborales</h2>
+                            <br>
+                            <h3>El sistema cubre contingencias derivadas del trabajo</h3>
+                            <div style="display:flex;">
+                                <div>
+
+                                    <p style="text-align:justify; font-size: 18px;padding: 1%;">
+                                        Accidente de trabajo
+                                    </p>
+
+                                    <p style="text-align:justify; font-size: 18px;padding: 1%;">
+                                        Todo suceso repentino que sobrevenga por causa o con ocasión del
+                                        trabajo, y que produzca en el trabajador una lesión orgánica, una
+                                        perturbación funcional o psiquiátrica, una invalidez o la muerte.
+                                        Aquel que se produce durante la ejecución de órdenes del empleador, o
+                                        contratante durante la ejecución de una labor bajo su autoridad, aún fuera
+                                        del
+                                        lugar y horas de trabajo.
+                                        El que se produzca durante el traslado de los trabajadores o contratistas
+                                        desde
+                                        su residencia a los lugares de trabajo o viceversa, cuando el transporte lo
+                                        suministre el empleador.
+
+                                    </p>
+
+                                </div>
+                                <div style=" padding: 2%;">
+                                    <img style="width: 100px; border-radius: 5px;"
+                                        src="assets/dist/images/accidente.jpg">
+                                </div>
+                            </div>
+                            <div style="display:flex;">
+                                <div>
+
+                                    <p style="text-align:justify; font-size: 18px;padding: 1%;">
+                                        Enfermedad laboral
+                                    </p>
+
+                                    <p style="text-align:justify; font-size: 18px;padding: 1%;">
+                                        Es todo estado patológico permanente o temporal generado como resultado de
+                                        la
+                                        exposición a factores de riesgo inherentes a la actividad
+                                        laboral o del medio en el que el trabajador se ha visto obligado a trabajar.
+
+                                    </p>
+
+                                </div>
+                                <div style=" padding: 2%;">
+                                    <img style="width: 100px; border-radius: 5px;"
+                                        src="assets/dist/images/enfermedadlaboral.jpg">
+                                </div>
+                            </div>
+
+                        </div>
+                        <!-- Diapositiva 8 -->
+                        <div id="con_mod_1_8" style="display:none;">
+                            <h2 class="animate__animated animate__slideInUp">Sistema General de Riesgos Laborales
+                            </h2>
+                            <h3>¿Quiénes intervienen en el SGRL?</h3>
+                            <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                style="text-align: center; font-size: 18px; padding-left: 2%">
+                                <strong>Accidente de trabajo / enfermedad laboral: (ATEL)</strong>
+                            </p>
+                            <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                style="text-align: center; font-size: 18px; padding-left: 2%">
+                                Atención y gastos relacionados con ATEL están a cargo de la ARL.
+                            </p>
+
+
+                            <div style="display:flex;">
+                                <div class="col-md-4 wobble animate__animated animate__bounceInUp"
+                                    style=" text-align:center;">
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        <strong>Instituto prestador de salud IPS</strong>
+                                    </p>
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        Cualquier IPS debe prestar atención inicial de urgencia
+                                    </p>
+                                    <img class="" src="assets/dist/images/hospital.jpg"
+                                        style="width: 100%; max-width: 200px; height: auto; border-radius: 5px;">
+                                </div>
+
+                                <div class="col-md-4 wobble animate__animated animate__bounceInUp"
+                                    style=" text-align:center;">
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        <strong>Entidades Prestadoras de Salud EPS</strong>
+                                    </p>
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        La EPS del trabajador debe prestar los servicios de salud que se requieran
+                                    </p>
+                                    <img class="" src="assets/dist/images/eps.jpg"
+                                        style="width: 100%; max-width: 200px; height: auto; border-radius: 5px;">
+                                </div>
+
+                            </div>
+                            <div class="col-md-4 wobble animate__animated animate__bounceInUp"
+                                style=" text-align:center;">
+
+                                <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                    style="text-align: justify; font-size: 18px; padding-left: 2%">
+                                    <strong>Red de IPS contratada por ARL</strong>
+                                </p>
+                                <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                    style="text-align: justify; font-size: 18px; padding-left: 2%">
+                                    Tratamiento de rehabilitación profesional
+                                    Servicios de medicina ocupacional
+
+                                </p>
+                                <img class="" src="assets/dist/images/medicos.jpg"
+                                    style="width: 100%; max-width: 200px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+                        <!-- Diapositiva 9 -->
+                        <div id="con_mod_1_9" style="display:none;">
+                            <h2 class="animate__animated animate__slideInUp">Sistema General de Riesgos Laborales
+                            </h2>
+                            <h3>Obligaciones de los actores del sistema</h3>
+                            <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                style="text-align: center; font-size: 18px; padding-left: 2%">
+                                <strong>Empleador</strong>
+                            </p>
+                            <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                style="text-align: center; font-size: 18px; padding-left: 2%">
+                                Afiliación
+                                Pago de la cotización
+                                Controlar el riesgo, estableciendo y ejecutando en forma permanente el Sistema de
+                                Gestión de Seguridad y Salud del Trabajo
+                                Informar a la ARL sobre circunstancias que afecten la cobertura.
+                            </p>
+                            <img class="" src="assets/dist/images/con_afil.jpg"
+                                style="width: 100%; max-width: 200px; height: auto; border-radius: 5px;">
+
+
+                            <div style="display:flex;">
+                                <div class="col-md-4 wobble animate__animated animate__bounceInUp"
+                                    style=" text-align:center;">
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        <strong>Trabajador</strong>
+                                    </p>
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        Procurar el cuidado de su salud y el cumplimiento de los estándares de
+                                        seguridad
+                                        y salud en el trabajo
+                                        Informar al empleador sobre su estado de salud y de circunstancias que
+                                        puedan
+                                        incidir en la operación o prestaciones del sistema
+                                        Participar en las estrategias y acciones de promoción y prevención de la
+                                        seguridad y salud en el trabajo
+
+                                    </p>
+                                    <img class="" src="assets/dist/images/trabajador.jpg"
+                                        style="width: 100%; max-width: 200px; height: auto; border-radius: 5px;">
+                                </div>
+
+                                <div class="col-md-4 wobble animate__animated animate__bounceInUp"
+                                    style=" text-align:center;">
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        <strong>ARL</strong>
+                                    </p>
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        Facilitar la afiliación
+                                        Registro y recaudo, ejecutado a través de la Planilla Integrada de
+                                        Autoliquidación de Aportes, PILA
+                                        Garantizar las prestaciones asistenciales (salud)
+                                        Garantizar las prestaciones económicas (ej. pensión)
+                                        Realizar actividades de promoción y prevención
+
+                                    </p>
+                                    <img class="" src="assets/dist/images/arl.png"
+                                        style="width: 100%; max-width: 200px; height: auto; border-radius: 5px;">
+                                </div>
+
+                            </div>
+                        </div>
+                        <!-- Diapositiva 10 -->
+                        <div id="con_mod_1_10" style="display:none;" class="animate__animated animate__zoomInUp">
+                            <h2>Sistema General de Riesgos Laborales</h2>
+                            <h3 class="titulo">Cómo se financia el SRL Actividades y clases de riesgo</h3>
+                            <p style="animation-delay:1.0s;text-align: justify; font-size: 18px; padding: 2%">
+                                El Fondo de Riesgos Laborales lo conforman los siguientes recursos:
+                                El uno por ciento (1%) del recaudo por cotizaciones a cargo de los empleadores.
+                                Aportes del presupuesto nacional.
+                                Las multas de que trata el decreto 1072 de 2015.
+                                Los recursos que aporten las entidades territoriales para planes de Prevención de
+                                Riesgos Laborales en sus respectivos territorios, o de agremiaciones o federaciones
+                                para
+                                sus afiliados.
+                                Las donaciones que reciba, y en general los demás recursos que reciba a cualquier
+                                título.
+                                <strong>Decreto 768 de 2022. Adopta la Tabla de Clasificación de Actividades
+                                    Económicas
+                                    para el Sistema General de Riesgos Laborales.
+                                    Se cuenta con 1104 actividades económicas, que se clasifican en cinco (5) clases
+                                    de
+                                    riesgo.
+                                </strong>
+                            </p>
+                        </div>
+
+                        <!-- Diapositiva 11 -->
+                        <div id="con_mod_1_11" style="display:none;" class="animate__animated animate__zoomInUp">
+                            <h2 class="titulo">Sistema General de Riesgos Laborales</h2>
+                            <br>
+                            <h3>Responder las siguientes preguntas</h3>
+                            <div style="display:flex;">
+                                <div>
+                                    <p style="text-align:justify; font-size: 18px;padding: 1%;">Para la
+                                        determinación de
+                                        Alto costo de recaudo</p>
+                                    <p style="text-align:justify; font-size: 18px;padding: 1%;">
+                                        La única fuente de financiación de las prestaciones sociales y económicas
+                                        del
+                                        SGRL son las cotizaciones que perciben las ARL.
+
+                                        La cotización tiene una destinación específica por Ley que no se cumple por
+                                        el
+                                        alto costo del recaudo.
+
+                                        El costo de recaudo a través de la Planilla Integrada
+                                        de Liquidación de Aportes –
+                                        PILA – es alto, especialmente en las empresas pequeñas.
+
+                                    </p>
+                                    <br>
+                                </div>
+
+                            </div>
+                            <div>
+                                <img class="animate__animated animate__fadeIn"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/dinero.jpg">
+                                <img class="animate__animated animate__fadeIn"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/cerdito.jpg">
+                                <img class="animate__animated animate__fadeIn"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/calculadora.png">
+                            </div>
+                        </div>
+                        <!-- Diapositiva 12 -->
+                        <div id="con_mod_1_12" style="display:none;">
+                            <h2 class="animate__animated animate__slideInUp">Sistema General de Riesgos Laborales
+                            </h2>
+                            <h3>Prestaciones económicas</h3>
+                            <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                style="text-align: center; font-size: 18px; padding-left: 2%">
+                                <strong>Subsidio por incapacidad temporal
+                                </strong>
+                            </p>
+                            <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                style="text-align: center; font-size: 18px; padding-left: 2%">
+                                Imposibilidad del trabajador para desempeñar su laboral por un tiempo determinado
+                                Subsidio del 100% del salario desde el día siguiente en que ocurrió el
+                                ATEL, hasta el final de rehabilitación o declaración de invalidez.
+
+                            </p>
+                            <img class="" src="assets/dist/images/incapacidad.jpg"
+                                style="width: 100%; max-width: 200px; height: auto; border-radius: 5px;">
+
+
+                            <div style="display:flex;">
+                                <div class="col-md-4 wobble animate__animated animate__bounceInUp"
+                                    style=" text-align:center;">
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        <strong>Indemnización por incapacidad permanente parcial</strong>
+                                    </p>
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        Disminución parcial pero definitiva en
+                                        alguna de sus facultades para realizar su trabajo habitual, consecuencia de
+                                        ATEL:
+                                        Pérdida entre el 5% y menos del 50% de la capacidad laboral (PCL)
+                                        Indemnización proporcional al daño en suma no inferior a 2 IBL*, ni superior
+                                        a
+                                        24 veces su IBL*.
+
+
+                                    </p>
+                                    <img class="" src="assets/dist/images/indegnizacion.jpg"
+                                        style="width: 100%; max-width: 200px; height: auto; border-radius: 5px;">
+                                </div>
+
+                                <div class="col-md-4 wobble animate__animated animate__bounceInUp"
+                                    style=" text-align:center;">
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        <strong>Auxilio funerario</strong>
+                                    </p>
+                                    <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                        style="text-align: justify; font-size: 18px; padding: 2%">
+                                        Se reconoce a quien compruebe haber sufragado los gastos de entierro. Su
+                                        monto
+                                        no puede ser inferior a 5 ni superior a 10 salarios mínimos.
+
+                                    </p>
+                                    <img class="" src="assets/dist/images/auxfunerario.png"
+                                        style="width: 100%; max-width: 400px; height: auto; border-radius: 5px;">
+                                </div>
+
+                            </div>
+                        </div>
+                        <!-- Diapositiva 13 -->
+                        <div id="con_mod_1_13" style="display:none;" class="animate__animated animate__zoomInUp">
+                            <h2 class="titulo">Sistema General de Riesgos Laborales</h2>
+                            <br>
+                            <h3>Se considera inválido el trabajador que pierda el 50% o más de su capacidad laboral.
+                                Pensión de invalidez
+                            </h3>
+                            <div style="display:flex;">
+                                <div>
+                                    <p style="text-align:justify; font-size: 18px;padding: 1%;">Para la
+                                        determinación de
+                                        Tasa de reemplazo de la renta vitalicia:</p>
+                                    <p style="text-align:justify; font-size: 18px;padding: 1%;">
+                                        PCL 50% - 66%: pensión con 60% del IBL.
+                                        PCL >66%: pensión con 75% del IBL.
+                                        Incremento del 15% por auxilio, cuando necesite ayuda para realizar las
+                                        funciones elementales de la vida.
+                                        Los pensionados por invalidez deben continuar cotizando a la EPS.
+
+
+                                    </p>
+                                    <br>
+                                    <img class="animate__animated animate__fadeIn"
+                                        style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/invalidez.jpg">
+                                </div>
+
+
+                            </div>
+                            <div>
+                                <p style="text-align:justify; font-size: 18px;padding: 1%;">Para la determinación de
+                                    Pensión de sobrevivientes</p>
+                                <p style="text-align:justify; font-size: 18px;padding: 1%;">
+                                    Si muere el afiliado o el pensionado, tendrán derecho a la pensión sus
+                                    beneficiarios de ley:
+                                    Tasa de reemplazo de la renta vitalicia:
+                                    Muerte del afiliado: 75% del IBL
+                                    Muerte del pensionado: 100% de la pensión
+                                    Ahorro pensional obligatorio:
+                                    Devolución de saldos (régimen de ahorro individual con solidaridad)
+                                    Indemnización sustitutiva (régimen solidario de prima media con
+                                    prestación definida) Art. 37 de la Ley 100 del 93
+
+
+                                </p>
+                                <br>
+                                <img class="animate__animated animate__fadeIn"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/ancianos.jpg">
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- Botones de navegación -->
+                    <div class="nav-buttons">
+                        <button class="nav-button back" onclick="cambiarDiapositiva('module_1', -1)" data-step="3"
+                            data-intro="Cuenta con botones para interactuar con las diapostivas, Regresa al paso anterior para revisar.
+                        <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">Anterior</button>
+                        <button id="siguente1" class="nav-button next" onclick="cambiarDiapositiva('module_1', 1)"
+                            data-step="4"
+                            data-intro="Continúa al siguiente paso para avanzar.
+                            <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">Siguiente</button>
+                        <button id="modulo2" class="nav-button next" onclick="iniciarModulo2('module_2', 1)"
+                            style="display:none;">Modulo 2</button>
+
+                    </div>
+                </div>
+
+                <div class="info" id="conten_modulo2" style="display:none;">
+                    <!-- Módulo 1 -->
+                    <div id="module_2" class="modul">
+                        <!-- Diapositiva 1 -->
+                        <div id="con_mod_2_1" class="animate__animated animate__rotateInDownLeft">
+                            <h2>Estándares mínimos del Sistema de Gestión de la Seguridad en el Trabajo</h2>
+
+                            <div style="display:flex;">
+                                <div>
+                                    <p style="text-align:center; font-size: 18px;">Incremento de esfuerzo</p>
+                                    <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/estandares.png">
+                                    <p style="text-align:justify; font-size: 14px;padding: 2%;">
+                                        Para garantizar el bienestar de los trabajadores en las empresas y
+                                        organizaciones en sus lugares de empleo y asegurar su eficiencia -sin
+                                        importar
+                                        el tamaño y el sector económico- se crearon los Estándares Mínimos del
+                                        Sistema
+                                        de Gestión de la Seguridad
+                                        Salud en el Trabajo (SG-SST), que son regulados por la Resolución 0312 de
+                                        2019.
+                                    </p>
+                                </div>
+
+                                <br>
+                            </div>
+                            <div style=" padding-left: 1%;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/estandar1.png">
+
+
+                            </div>
+
+                        </div>
+
+                        <!-- Diapositiva 2 -->
+                        <div id="con_mod_2_2" style="display:none;">
+                            <h2 class="animate__animated animate__slideInUp">Estándares mínimos del Sistema de
+                                Gestión
+                                de la Seguridad en el Trabajo</h2>
+                            <h3>Estándares Mínimos SG – SST
+                                Res. 0312 de 2019
+                            </h3>
+                            <p class="animated bounceInLeft animate__animated animate__bounceInUp"
+                                style="text-align: justify; font-size: 18px; padding: 2%">
+                                Los estándares del Sistema de Gestión de la Seguridad y Salud en el Trabajo,
+                                requiere
+                                que la empresa:
+
+                                Designe a un responsable encargado de planificar, implementar y evaluar medidas de
+                                seguridad y salud en el trabajo.
+
+                                Asigne funciones al responsable del SGSST para gestionar el cumplimiento de los
+                                estándares a fin de prevenir accidentes laborales, enfermedades ocupacionales y
+                                promover
+                                un entorno laboral seguro.
+
+                                Y como resultado del cumplimiento de los estándares mínimos se protejan derechos y
+                                la
+                                integridad de los trabajadores.
+                            </p>
+
+                            <div class="col-md-4 wobble animate__animated animate__bounceInUp"
+                                style=" text-align:center;">
+                                <img class="" src="assets/dist/images/casco.png"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                            <div class="col-md-4 wobble animate__animated animate__bounceInUp"
+                                style=" text-align:center;">
+                                <img class="" src="assets/dist/images/estandar2.jpg"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+
+                        </div>
+
+                        <!-- Diapositiva 3 -->
+                        <div id="con_mod_2_3" style="display:none;" class="animate__animated animate__heartBeat">
+                            <h2>Estándares mínimos del Sistema de Gestión
+                                de la Seguridad en el Trabajo</h2>
+
+                            <div>
+
+                                <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/est_min1.png">
+
+                            </div>
+                            <div style=" padding: 1%;">
+                                <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px; margin-bottom: 50px;"
+                                    src="assets/dist/images/est_min2.png">
+
+                            </div>
+
+                        </div>
+
+                        <!-- Diapositiva 4 -->
+                        <div id="con_mod_2_4" style="display:none;" class="animate__animated animate__zoomInUp">
+                            <h2>Estándares mínimos del Sistema de Gestión
+                                de la Seguridad en el Trabajo</h2>
+                            <div>
+
+                                <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/est_min3.png">
+
+                            </div>
+                            <div style=" padding: 1%;">
+                                <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px; margin-bottom: 50px;"
+                                    src="assets/dist/images/est_min4.png">
+
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 5 -->
+                        <div id="con_mod_2_5" style="display:none;" class="animate__animated animate__heartBeat">
+                            <h2>Estándares mínimos del Sistema de Gestión
+                                de la Seguridad en el Trabajo</h2>
+                            <br>
+                            <div>
+
+                                <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/est_min5.png">
+
+                            </div>
+                            <div style=" padding: 1%;">
+                                <img style="width: 100%; max-width: 200px; height: auto; border-radius: 5px; margin-bottom: 50px;"
+                                    src="assets/dist/images/golf.jpg">
+
+                            </div>
+
+                        </div>
+                        <!-- Diapositiva 6 -->
+                        <div id="con_mod_2_6" style="display:none;" class="animate__animated animate__zoomInUp">
+                            <h2>Estándares mínimos del Sistema de Gestión
+                                de la Seguridad en el Trabajo</h2>
+                            <div style="padding: 2%;">
+
+                                <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/traba_1.png">
+
+                            </div>
+                            <div style=" padding: 1%;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px; margin-bottom: 50px;"
+                                    src="assets/dist/images/traba_2.jpg">
+
+                            </div>
+                        </div>
+                        <!-- Diapositiva 7 -->
+                        <div id="con_mod_2_7" style="display:none;" class="animate__animated animate__heartBeat">
+                            <h2>Estándares mínimos del Sistema de Gestión
+                                de la Seguridad en el Trabajo</h2>
+                            <br>
+                            <div>
+
+                                <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/estandar8.png">
+
+                            </div>
+
+
+                        </div>
+                        <!-- Diapositiva 8 -->
+                        <div id="con_mod_2_8" style="display:none;" class="animate__animated animate__zoomInUp">
+                            <h2>Estándares mínimos del Sistema de Gestión
+                                de la Seguridad en el Trabajo</h2>
+                            <div style="padding: 2%;">
+
+                                <div style=" padding: 1%;">
+                                    <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px; margin-bottom: 50px;"
+                                        src="assets/dist/images/estandar9.png">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <!-- Diapositiva 9 -->
+                        <div id="con_mod_2_9" style="display:none;" class="animate__animated animate__heartBeat">
+                            <h2>Estándares mínimos del Sistema de Gestión
+                                de la Seguridad en el Trabajo</h2>
+
+                            <div style=" padding: 1%;">
+                                <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px; margin-bottom: 50px;"
+                                    src="assets/dist/images/estandar10.png">
+
+                            </div>
+                        </div>
+                        <!-- Diapositiva 10 -->
+                        <div id="con_mod_2_10" style="display:none;" class="animate__animated animate__zoomInUp">
+                            <h2>Estándares mínimos del Sistema de Gestión
+                                de la Seguridad en el Trabajo</h2>
+                            <div style="padding: 2%;">
+
+                                <div style=" padding: 1%;">
+                                    <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px; margin-bottom: 50px;"
+                                        src="assets/dist/images/estandar12.png">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <!-- Diapositiva 11 -->
+                        <div id="con_mod_2_11" style="display:none;" class="animate__animated animate__heartBeat">
+                            <h2>Estándares mínimos del Sistema de Gestión
+                                de la Seguridad en el Trabajo</h2>
+
+                            <div style=" padding: 1%;">
+                                <img style="width: 100%; max-width: 500px; height: auto; border-radius: 5px; margin-bottom: 50px;"
+                                    src="assets/dist/images/estandar13.png">
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Botones de navegación -->
+                    <div class="nav-buttons">
+                        <button id="modulo1" class="nav-button next" onclick="iniciarModulo('module_1',13)">Modulo
+                            1</button>
+                        <button id="atras2" class="nav-button back" onclick="cambiarDiapositiva2('module_2', -1)"
+                            style="display:none;">Anterior</button>
+                        <button id="siguente2" class="nav-button next"
+                            onclick="cambiarDiapositiva2('module_2', 1)">Siguiente</button>
+                        <button id="modulo3" class="nav-button next" onclick="iniciarModulo3('module_3')"
+                            style="display:none;">Modulo 3</button>
+
+                    </div>
+                </div>
+                <div class="info" id="conten_modulo3" style="display:none;">
+                    <!-- Módulo 1 -->
+                    <div id="module_3" class="modul">
+                        <!-- Diapositiva 1 -->
+                        <div id="con_mod_3_1">
+                            <h2 class="titulo animate__animated animate__fadeInUp" style="animation-delay: 0.5s;">
+                                Evaluación de Riesgos Laborales</h2>
+                            <div style="display:flex;">
+                                <div class="text">
+                                    <p class="animate__animated animate__bounceInLeft"
+                                        style="animation-delay: 0.5s;text-align: justify; font-size: 18px; padding: 2%; ">
+                                        En la Evaluación de Riesgos se identifican y valoran los riesgos que existen
+                                        en la empresa y se establecen las medidas preventivas para su control.
+                                        Proporciona información necesaria para que, la organización pueda tomar
+                                        decisiones adecuadas sobre qué medidas debes adoptar y cuándo llevarlas a
+                                        cabo.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+                            <div style="padding: 1%;" class="responsive-image">
+                                <img class="animate__animated animate__fadeIn"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/fig1.jpg">
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 2 -->
+                        <div id="con_mod_3_2" style="display:none;">
+                            <h2 class="titulo animate__animated animate__fadeInUp" style="animation-delay: 0.5s;">
+                                Evaluación de Riesgos Laborales</h2>
+                            <h2 class="animate__animated animate__fadeInUp" style="animation-delay:  0.5s;">LA
+                                EVALUACIÓN DE RIESGOS
+                                GTC 45
+                            </h2><br>
+
+
+                            <div class="col-md-4 animate__animated animate__wobble"
+                                style="animation-duration:  0.5s; text-align:center; ">
+                                <img class="animate__animated animate__zoomIn" src="assets/dist/images/fig2.png"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+
+                            </div>
+
+                        </div>
+
+                        <!-- Diapositiva 3 -->
+                        <div id="con_mod_3_3" style="display:none;">
+                            <h2 class="titulo animate__animated animate__fadeInUp" style="animation-delay: 0.5s;">
+                                Evaluación de Riesgos Laborales</h2>
+                            <h2 class="animate__animated animate__fadeInUp" style="animation-delay:  0.5s;">
+                                Estructura de Información para Evaluación de Riesgos
+                            </h2>
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s;text-align: justify; font-size: 18px; padding-left: 2%">
+                                <strong>1.</strong> Descripción del ámbito de aplicación y método de evaluación
+                                utilizado.
+                            </p>
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s;text-align: justify; font-size: 18px; padding-left: 2%">
+                                <strong>2.</strong> Estructura de la empresa e información de riesgos y medidas
+                                correctoras para los distintos puestos de trabajo (usualmente se utilizan fichas o
+                                tablas).
+                                La legislación establece que la Evaluación de Riesgos debe contemplar todos los
+                                puestos de trabajo de la empresa. Para garantizar esto, los puestos deberán estar
+                                indicados explícitamente en el documento.
+
+                                A fin de evitar la repetición de riesgos asociados a lugares o actividades comunes a
+                                varios puestos de trabajo, se sugiere diferenciar también estos aspectos en la
+                                estructura de la empresa.
+
+                            </p>
+                            <img class="animate__animated animate__zoomIn" src="assets/dist/images/fig3.png"
+                                style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            <img class="animate__animated animate__zoomIn" src="assets/dist/images/fig4.png"
+                                style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                        </div>
+                        <!-- Diapositiva 4 -->
+                        <div id="con_mod_3_4" style="display:none;">
+                            <h2 class="titulo animate__animated animate__fadeInUp" style="animation-delay: 0.5s;">
+                                Evaluación de Riesgos Laborales</h2>
+                            <h3>Evaluación de Riesgos</h3>
+
+
+                            <div class="col-md-4 animate__animated animate__wobble"
+                                style="animation-duration:  0.5s; text-align:center; ">
+                                <p class="animate__animated animate__bounceInLeft"
+                                    style="animation-delay: 0.5s;text-align: justify; font-size: 18px; padding-left: 2%">
+                                    <strong>1.</strong> Identificación de los factores de riesgo (peligros).
+                                </p>
+                                <p class="animate__animated animate__bounceInLeft"
+                                    style="animation-delay: 0.5s;text-align: justify; font-size: 18px; padding-left: 2%">
+                                    En todos y cada uno de los puestos y lugares de trabajo de la empresa deberán estar
+                                    identificadas aquellas situaciones anómalas o circunstancias del trabajo que puedan
+                                    dar lugar a daños a los trabajadores, como:
+                                    al mismo nivel, golpes contra objetos, atrapamientos, contactos térmicos, etc.
+                                </p>
+                                <p class="animate__animated animate__bounceInLeft"
+                                    style="animation-delay: 0.5s;text-align: justify; font-size: 18px; padding-left: 2%">
+                                    <strong>2.</strong> Estimación de la probabilidad y consecuencias de cada riesgo
+                                    identificado
+
+                                </p>
+                                <p class="animate__animated animate__bounceInLeft"
+                                    style="animation-delay: 0.5s;text-align: justify; font-size: 18px; padding-left: 2%">
+                                    La probabilidad indica la “facilidad” de que se produzca la situación que daría
+                                    lugar
+                                    al daño. Se puede graduar en baja, media y alta.
+                                </p>
+                                <img class="animate__animated animate__zoomIn" src="assets/dist/images/fig5.png"
+                                    style="width: 100%; max-width: 400px; height: auto; border-radius: 5px;">
+                            </div>
+
+                        </div>
+                        <!-- Diapositiva 5 -->
+                        <div id="con_mod_3_5" style="display:none;">
+                            <h2 class="titulo animate__animated animate__fadeInUp" style="animation-delay: 0.5s;">
+                                Evaluación de Riesgos Laborales</h2>
+                            <h2 class="animate__animated animate__fadeInUp" style="animation-delay:  0.5s;">
+                                CONSECUENCIAS</h2><br>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s;text-align: justify; font-size: 18px;">
+                                Reflejan la severidad o gravedad del daño que se puede esperar en caso de
+                                materialización del riesgo de
+                                accidente, pudiendo catalogarse en ligeramente dañino, dañino y extremadamente dañino
+                            </p>
+
+                            <div class="col-md-4 animate__animated animate__wobble"
+                                style="animation-duration:  0.5s; text-align:center; ">
+                                <img class="nimate__animated animate__bounceInLeft" src="assets/dist/images/fig6.png"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+
+                            </div>
+
+                        </div>
+                        <!-- Diapositiva 6 -->
+                        <div id="con_mod_3_6" style="display:none;">
+                            <h2 class="titulo animate__animated animate__fadeInUp" style="animation-delay: 0.5s;">
+                                Evaluación de Riesgos Laborales</h2>
+                            <h2 class="animate__animated animate__fadeInUp" style="animation-delay:  0.5s;">LA
+                                Evaluación de riesgos
+                            </h2><br>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s;text-align: justify; font-size: 18px;">
+                                <strong>Evaluación de riesgos</strong>
+                            </p>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s;text-align: justify; font-size: 18px;">
+                                Cruzando las variables probabilidad y consecuencia en la siguiente tabla, obtendremos la
+                                valoración final del riesgo,
+                                pudiendo considerarse trivial, tolerable, moderado, importante e intolerable.
+                            </p>
+
+                            <div class="col-md-4 animate__animated animate__wobble"
+                                style="animation-duration:  0.5s; text-align:center; ">
+                                <img class="animate__animated animate__zoomIn" src="assets/dist/images/fig7.png"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+
+                            </div>
+
+                        </div>
+                        <!-- Diapositiva 7 -->
+                        <div id="con_mod_3_7" style="display:none;">
+                            <h2 class="titulo animate__animated animate__fadeInUp" style="animation-delay: 0.5s;">
+                                Evaluación de Riesgos Laborales
+                            </h2>
+                            <h3 class="animate__animated animate__bounceInLeft">Medidas Preventivas y Correctivas</h3>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;">
+                                La elección de estas medidas deberá hacerse siguiendo los Principios de la acción
+                                preventiva:
+                            </p>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;">
+                                › Evitar los riesgos.
+                            </p>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;">
+                                › Evaluar los riesgos que no se puedan evitar.
+                            </p>
+
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;"
+                                class="animate__animated animate__bounceInLeft">
+                                › Combatir los riesgos en su origen
+                            </p>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;">
+                                › Adaptar el trabajo a la persona, en particular en lo que respecta a la concepción de
+                                los puestos de trabajo, así como a la elección de los equipos y los métodos de trabajo y
+                                de producción, con miras, en particular,
+                                a atenuar el trabajo monótono y repetitivo y a reducir los efectos del mismo en la
+                                salud.
+                            </p>
+
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;"
+                                class="animate__animated animate__bounceInLeft">
+                                La elección de estas medidas deberá hacerse siguiendo los Principios de la acción
+                                preventiva:
+                            </p>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;">
+                                › Tener en cuenta la evolución de la técnica.
+                            </p>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;">
+                                › Sustituir lo peligroso por lo que entrañe poco o ningún peligro.
+                            </p>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;">
+                                › Planificar la prevención, buscando un conjunto coherente que integre en ella la
+                                técnica, la organización del trabajo, las condiciones de trabajo, las relaciones
+                                sociales y la influencia de los factores ambientales en el trabajo.
+                            </p>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;">
+                                › Adoptar medidas que antepongan la protección colectiva a la individual.
+                            </p>
+
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding-left: 2%; margin-bottom: 15px;">
+                                › Dar las debidas instrucciones a los trabajadores.
+                            </p>
+
+                            <div style="padding: 1%;" class="responsive-image">
+                                <img class="animate__animated animate__zoomIn"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px; margin-bottom: 50px;"
+                                    src="assets/dist/images/fig8.jpg">
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 8 -->
+                        <div id="con_mod_3_8" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp" style="animation-delay: 0.5s;">
+                                ¡Felicidades!
+                            </h2>
+                            <h3 class="titulo animate__animated animate__fadeInUp" style="animation-delay:  0.5s;">
+                                ¡Has
+                                completado este módulo!</h3>
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s;text-align: justify; font-size: 18px; padding: 2%">
+                                <strong>¡Gran trabajo!</strong>
+                                Has dado un paso importante en tu aprendizaje. Este logro es un reflejo de tu
+                                dedicación
+                                y esfuerzo.
+                                Continúa avanzando y sigue alcanzando tus metas. Recuerda que cada paso que das te
+                                lleva
+                                más cerca de tus sueños.
+                                ¡El éxito está a tu alcance!
+                            </p>
+
+                            <div class="col-md-4 animate__animated animate__wobble"
+                                style="animation-duration:  0.5s; text-align:center; ">
+                                <img class="animate__animated animate__zoomIn" src="assets/dist/images/chulo.jpg"
+                                    alt="Felicidades"
+                                    style="width: 20%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botones de navegación -->
+                    <div class="nav-buttons">
+                        <button id="btn_3" class="nav-button next" onclick="iniciarModulo2('module_2' , 0,11)">Modulo
+                            2</button>
+                        <button id="atras3" class="nav-button back" onclick="cambiarDiapositiva3('module_3', -1)"
+                            style="display:none;">Anterior</button>
+                        <button id="siguente3" class="nav-button next"
+                            onclick="cambiarDiapositiva3('module_3', 1)">Siguiente</button>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Modal -->
+    <div id="recursos-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="contenido-modal">
+                <div class="section">
+                    <h2 style="color:#7d1541;">DECANO DE LA ESCUELA DE INGENIEROS Y OFICIAL DE EDUCACIÓN SUPERIOR</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/MayorJudyAndreaVaquiro.PNG" alt="Imagen Descriptiva"
+                            style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-1">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">MY Judy Andrea Vaquiro Horta</h3>
+                            <p style="margin-left: 20px;">
+                                En la Escuela de Ingenieros, nuestro propósito es formar profesionales de alto
+                                rendimiento
+                                en ingeniería civil, con una sólida base académica, ética y técnica que les permita
+                                enfrentar
+                                y resolver los desafíos que se les presenten. Desde la dirección de esta escuela, me he
+                                enfocado
+                                en construir un modelo educativo integral que garantice tanto el desarrollo de
+                                habilidades técnicas
+                                como el fortalecimiento de valores.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">ASESOR DE COMANDO DE LA ESCUELA DE INGENIEROS MILITARES</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/SM.GERARDOVELASCO.PNG" alt="Otra Imagen"
+                            style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-2">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">SM Gerardo Velasco Molano</h3>
+                            <p style="margin-left: 20px;">
+                                Mi rol como Asesor de Comando implica ser la voz de los Suboficiales y Soldados, y
+                                asegurar
+                                que sus necesidades y aspiraciones sean escuchadas y atendidas. A través de mis
+                                funciones,
+                                busco construir un ambiente de respeto, profesionalismo y apoyo, en sintonía con los
+                                objetivos
+                                de nuestro Ejército Nacional.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">DIRECTOR DE LA ESCUELA DE INGENIEROS MILITARES</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/CoronelIBanez.PNG" alt="Otra Imagen"
+                            style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-3">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">TC Norbey Roberto Ibáñez Rodríguez</h3>
+                            <p style="margin-left: 20px;">
+                                Como director, mi propósito es orientar todos los esfuerzos de nuestra unidad conforme a
+                                las estrategias de formación de la Escuela, asegurando que cada proceso y acción
+                                contribuya al cumplimiento de los objetivos institucionales. En la Escuela de Ingenieros
+                                Militares, trabajamos con firmeza y dedicación para garantizar el desarrollo profesional
+                                y operativo de nuestro personal
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">SECRETARIO ACADÉMICO</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/TenienteUpegui.PNG" alt="Otra Imagen"
+                            style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-4">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">TE Geider Johann Upegui</h3>
+                            <p style="margin-left: 20px;">
+                                Como notario designado por el Consejo Académico y cuyo nombramiento debe ser notificado
+                                al ICFES, mi propósito es asegurar la correcta validación de certificados de estudio,
+                                diplomas y constancias, manteniendo al día la base de datos académica y documental de
+                                nuestra institución
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">DIRECTORA DEL PROGRAMA DE INGENIERÍA CIVIL A DISTANCIA</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/DraLucelly.PNG" alt="Otra Imagen"
+                            style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-5">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">Dra Lucelly Elvira Cuadro Benavides</h3>
+                            <p style="margin-left: 20px;">
+                                Mi propósito como directora de este programa es liderar un modelo académico que combine
+                                excelencia en la enseñanza y pertinencia en el ámbito profesional. Nuestra misión es
+                                proporcionar una formación de calidad que prepare a los estudiantes para enfrentar los
+                                desafíos de la ingeniería civil en contextos tanto militares como civiles, siempre
+                                adaptándonos a los avances tecnológicos y las necesidades del mercado
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="video-modal" class="modal" style="display: none;">
+        <div class="modal-content" style="width: 100%; max-width: 665px;">
+            <span class="close-video">&times;</span>
+            <video id="video-player" controls style="width: 100%;">
+                <source id="video-source" src="" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+            </video>
+        </div>
+    </div>
+
+    <script>
+        // Elementos de la modal y videos
+        const videoModal = document.getElementById('video-modal');
+        const videoPlayer = document.getElementById('video-player');
+        const closeVideo = document.querySelector('.close-video');
+
+        // Rutas de los videos
+        const videos = {
+            'imagen-video-1': 'assets/dist/images/MayorJudyAndreaVaquiro.mp4',
+            'imagen-video-2': 'assets/dist/images/SM.GERARDOVELASCO.mp4',
+            'imagen-video-3': 'assets/dist/images/CoronelIBanez.mp4',
+            'imagen-video-4': 'assets/dist/images/TenienteUpegui.mp4',
+            'imagen-video-5': 'assets/dist/images/DraLucelly.mp4',
+
+        };
+
+        // Abrir modal de video correspondiente
+        document.querySelectorAll('img[id^="imagen-video"]').forEach(img => {
+            img.addEventListener('click', () => {
+                const videoSrc = videos[img.id];
+                if (videoSrc) {
+                    videoPlayer.src = videoSrc;
+                    videoPlayer.play();
+                    videoModal.style.display = 'block';
+                }
+            });
+        });
+
+        // Cerrar modal y pausar video
+        closeVideo.addEventListener('click', () => {
+            videoModal.style.display = 'none';
+            videoPlayer.pause();
+            videoPlayer.currentTime = 0;
+        });
+
+        // Cerrar modal cuando se hace clic fuera del contenido
+        window.addEventListener('click', (event) => {
+            if (event.target === videoModal) {
+                videoModal.style.display = 'none';
+                videoPlayer.pause();
+                videoPlayer.currentTime = 0;
+            }
+        });
+    </script>
+    <footer>
+
+        <div class="footer-content">
+            <div class="audio-player">
+                <audio id="audio_intro" src="assets/dist/audios/intro.mp3"></audio>
+                <audio id="audio" src="assets/dist/audios/con_mod_1_1.mp3"></audio>
+
+                <!-- Botón con play/pausa y control de velocidad adentro -->
+                <button id="btn_intro">
+                    <span class="button-text">Introducción</span>
+                    <i class="fas fa-play"></i>
+
+                    <!-- Mini botón de velocidad -->
+                    <span id="btn_speed" class="speed-control">1x</span>
+                </button>
+
+
+                <button id="play-pause-btn">
+                    <span class="button-text">Iniciar Audio</span>
+                    <i class="fas fa-play"></i>
+                    <!-- Mini botón velocidad -->
+                    <span id="btn_speed_player" class="speed-control">1x</span>
+                </button>
+
+            </div>
+        </div>
+
+
+
+        <div class="footer-content" data-step="6" data-intro="O puedes vistarnos en nuestras redes sociales">
+            <a href="https://facebook.com" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://spotify.com" target="_blank" class="social-icon"><i class="fab fa-spotify"></i></a>
+            <a href="https://tiktok.com" target="_blank" class="social-icon"><i class="fab fa-tiktok"></i></a>
+        </div>
+    </footer>
+    <script>
+        // Obtener el modal
+        var modal = document.getElementById("recursos-modal");
+
+        // Obtener el botón que abre el modal
+        var btn = document.getElementById("recursos-btn");
+
+        // Obtener el elemento <span> que cierra la modal
+        var span = document.getElementsByClassName("close")[0];
+
+        // Cuando el usuario hace clic en el botón, abrir la modal
+        btn.onclick = function () {
+            modal.style.display = "block";
+        }
+
+        // Cuando el usuario hace clic en <span> (x), cerrar la modal
+        span.onclick = function () {
+            modal.style.display = "none";
+        }
+
+        // Cuando el usuario hace clic en cualquier parte fuera de la modal, cerrarla
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/intro.js/minified/intro.min.js"></script>
+    <script src="app.js"></script>
+    <script src="SCORM_API_wrapper.js"></script>
+    <script src="scorm.js"></script>
+
+</body>
+
+</html>
